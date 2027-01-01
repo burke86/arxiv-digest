@@ -365,183 +365,183 @@
     "runs_checked": 2
   },
   "quasar": {
-    "total_hits": 402,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 411,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "active galactic nucleus": {
-    "total_hits": 3147,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 3202,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "AGN variability": {
-    "total_hits": 74,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 77,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "changing-look AGN": {
     "total_hits": 2,
     "last_hit": "2026-11-12",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "extreme variability quasar": {
-    "total_hits": 5,
-    "last_hit": "2026-11-27",
-    "runs_checked": 60
+    "total_hits": 6,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "structure function": {
-    "total_hits": 313,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 315,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "damped random walk": {
-    "total_hits": 15,
-    "last_hit": "2026-12-18",
-    "runs_checked": 60
+    "total_hits": 16,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "stochastic variability": {
-    "total_hits": 21,
-    "last_hit": "2026-12-18",
-    "runs_checked": 60
+    "total_hits": 22,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "accretion disk": {
-    "total_hits": 337,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 344,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "disk-corona coupling": {
     "total_hits": 2,
     "last_hit": "2026-12-11",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "Eddington ratio": {
-    "total_hits": 77,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 78,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "alpha_OX": {
-    "total_hits": 48,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 49,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "photon index": {
-    "total_hits": 63,
-    "last_hit": "2026-12-29",
-    "runs_checked": 60
+    "total_hits": 64,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "reverberation mapping": {
-    "total_hits": 45,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 46,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "continuum lag": {
-    "total_hits": 61,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 62,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "inter-band lag": {
     "total_hits": 16,
     "last_hit": "2026-12-22",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "quasar cosmology": {
     "total_hits": 27,
     "last_hit": "2026-12-23",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "Hubble diagram": {
-    "total_hits": 29,
-    "last_hit": "2026-12-25",
-    "runs_checked": 60
+    "total_hits": 30,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "Hubble constant": {
-    "total_hits": 119,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 121,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "dark energy": {
-    "total_hits": 674,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 683,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "w0-wa": {
     "total_hits": 0,
     "last_hit": null,
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "AGN host galaxy": {
     "total_hits": 121,
     "last_hit": "2026-12-25",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "selection effects": {
-    "total_hits": 197,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 202,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "intermediate-mass black hole": {
-    "total_hits": 109,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 111,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "black-hole occupation fraction": {
     "total_hits": 7,
     "last_hit": "2026-11-24",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "strong gravitational lensing": {
-    "total_hits": 111,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 112,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "galaxy cluster": {
-    "total_hits": 829,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 837,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "cluster substructure": {
     "total_hits": 54,
     "last_hit": "2026-12-25",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "subhalo mass function": {
     "total_hits": 30,
     "last_hit": "2026-12-24",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "self-interacting dark matter": {
     "total_hits": 49,
     "last_hit": "2026-12-25",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "lens model": {
-    "total_hits": 173,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 174,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "Little Red Dot": {
-    "total_hits": 133,
-    "last_hit": "2026-12-25",
-    "runs_checked": 60
+    "total_hits": 134,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "high-redshift compact AGN": {
     "total_hits": 8,
     "last_hit": "2026-12-18",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "Rubin Observatory": {
-    "total_hits": 142,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 144,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   },
   "LSST": {
     "total_hits": 172,
     "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "runs_checked": 61
   },
   "DESI": {
-    "total_hits": 1113,
-    "last_hit": "2026-12-31",
-    "runs_checked": 60
+    "total_hits": 1132,
+    "last_hit": "2027-01-01",
+    "runs_checked": 61
   }
 }
